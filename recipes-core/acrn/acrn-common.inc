@@ -14,7 +14,7 @@ SRCBRANCH = "release_3.3"
 
 UPSTREAM_CHECK_GITTAGREGEX = "^v(?P<pver>\d+(\.\d+)+)$"
 
-S = "${WORKDIR}/git"
+#S = "${WORKDIR}/git"
 
 CVE_PRODUCT = "acrn"
 
